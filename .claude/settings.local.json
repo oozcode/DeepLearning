@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c ' *)",
+      "Bash(python -c 'import json,io,sys; sys.stdout=io.TextIOWrapper\\(sys.stdout.buffer,encoding='\\\\''utf-8'\\\\''\\); nb=json.load\\(open\\('\\\\''c:/Users/anton/Desktop/DeepLearning/Entrega_1__CNN \\(2\\).ipynb'\\\\'', encoding='\\\\''utf-8'\\\\''\\)\\); *)"
+    ]
+  }
+}
